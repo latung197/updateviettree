@@ -1,11 +1,11 @@
 {
     "product":  "VietTree",
-    "version":  "0.1.0",
-    "releasedUtc":  "2026-11-30T16:21:21Z",
-    "downloadUrl":  "https://github.com/latung197/updateviettree/releases/download/v0.1.0/VietTree-Setup-0.1.0.exe",
-    "sizeBytes":  48794854,
-    "sha256":  "082a19c9a4c5539650931b38b61399af206711f479c66b21b9b9513c5a4d3618",
+    "version":  "0.1.1",
+    "releasedUtc":  "2026-11-30T16:42:41Z",
+    "downloadUrl":  "https://github.com/latung197/updateviettree/releases/download/v0.1.1/VietTree-Setup-0.1.1.exe",
+    "sizeBytes":  48797606,
+    "sha256":  "5c4d4942314cd002bbc49202dafdd5fa3df77b6635b60555c9ac159e47e27577",
     "notes":  [
-
+                  "Bản thử luồng cập nhật: chưa có thay đổi chức năng so với 0.1.0."
               ]
 }
