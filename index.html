@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tải VietTree</title>
+<style>
+  :root { --bg:#f6f3ee; --card:#fff; --ink:#2b2220; --muted:#6b5f5a; --accent:#8b2b2b; --line:#e3dcd2; --warn:#fff6e0; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#1d1716; --card:#2a2120; --ink:#f1e9e4; --muted:#bfb0a8; --accent:#e58c7e; --line:#43372f; --warn:#3a3020; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.6 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-family:Cambria,Georgia,serif; font-size:34px; margin:0 0 4px; color:var(--accent); }
+  h2 { font-size:22px; margin:28px 0 8px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 24px; margin-top:20px; }
+  .muted { color:var(--muted); font-size:16px; }
+  a.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; font-size:20px; font-weight:600;
+          padding:14px 26px; min-height:44px; border-radius:10px; margin-top:12px; }
+  a.btn:focus-visible { outline:3px solid #1f5fa8; outline-offset:3px; }
+  code { font-family:Consolas,monospace; font-size:15px; word-break:break-all; }
+  .warn { background:var(--warn); border:1px solid var(--line); border-radius:10px; padding:12px 16px; margin-top:12px; }
+  ol li { margin:6px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>VietTree</h1>
+  <p class="muted">Phần mềm quản lý gia phả dòng họ cho Windows. Chạy trên máy của bạn, không cần internet, không gửi dữ liệu gia phả đi đâu.</p>
+
+  <div class="card" id="card" aria-live="polite">
+    <p id="status">Đang đọc thông tin bản mới nhất…</p>
+    <p id="details" class="muted" hidden></p>
+    <a id="download" class="btn" href="#" hidden>Tải VietTree</a>
+    <p id="hashrow" class="muted" hidden>Mã băm SHA-256 để đối chiếu: <code id="hash"></code></p>
+  </div>
+
+  <h2>Cài đặt</h2>
+  <ol>
+    <li>Tải tệp về, rồi bấm đúp để chạy. Không cần quyền quản trị.</li>
+    <li>Nếu Windows hiện khung xanh "Windows đã bảo vệ PC của bạn", bấm <b>Thông tin thêm</b>, rồi <b>Vẫn chạy</b>. Chỉ làm vậy với tệp tải từ trang này.</li>
+    <li>Chọn thư mục cài (hoặc bấm <b>Tiến</b> để dùng thư mục gợi ý) và chờ cài xong.</li>
+  </ol>
+
+  <h2>Cập nhật từ bản cũ</h2>
+  <p>Nên sao lưu trước (mục <b>Sao lưu và phục hồi</b> trong phần mềm). Đóng phần mềm rồi chạy bộ cài mới: gia phả, ảnh và bản sao lưu của bạn được giữ nguyên.</p>
+
+  <div class="warn">Khi gỡ cài đặt, ô <b>Xóa hết dữ liệu</b> mặc định <b>không tích</b>. Chỉ tích khi bạn chắc chắn muốn xóa toàn bộ gia phả trên máy.</div>
+</main>
+<script>
+(function () {
+  var s = document.getElementById('status');
+  function esc(t) { return String(t == null ? '' : t); }
+  fetch('version.json', { cache: 'no-store' }).then(function (r) {
+    if (!r.ok) throw new Error('http ' + r.status);
+    return r.json();
+  }).then(function (v) {
+    var ok = v && typeof v.version === 'string' && typeof v.downloadUrl === 'string' && /^https:\/\//.test(v.downloadUrl);
+    if (!ok) throw new Error('bad manifest');
+    s.textContent = 'Bản mới nhất: ' + esc(v.version);
+    var d = [];
+    if (v.releasedUtc) { var t = new Date(v.releasedUtc); if (!isNaN(t)) d.push('Phát hành ngày ' + t.toLocaleDateString('vi-VN')); }
+    if (v.sizeBytes) d.push('Dung lượng khoảng ' + (v.sizeBytes / 1048576).toFixed(1) + ' MB');
+    var det = document.getElementById('details'); det.textContent = d.join(' · '); det.hidden = d.length === 0;
+    var a = document.getElementById('download'); a.href = v.downloadUrl; a.hidden = false;
+    if (v.sha256) { document.getElementById('hash').textContent = v.sha256; document.getElementById('hashrow').hidden = false; }
+  }).catch(function () {
+    s.textContent = 'Chưa đọc được thông tin bản mới nhất. Hãy tải lại trang, hoặc liên hệ nhà phát hành.';
+  });
+})();
+</script>
+</body>
+</html>
