@@ -1,19 +1,18 @@
 {
     "product":  "VietTree",
-    "version":  "0.2.0",
-    "releasedUtc":  "2026-12-10T15:46:32Z",
-    "downloadUrl":  "https://github.com/latung197/updateviettree/releases/download/v0.2.0/VietTree-Setup-0.2.0.exe",
-    "sizeBytes":  49022201,
-    "sha256":  "499de95d73ec21a4201824e5905303576f08ee0645014cd43c86822138f571ca",
+    "version":  "0.1.0",
+    "releasedUtc":  "2026-12-12T14:51:39Z",
+    "downloadUrl":  "https://github.com/latung197/updateviettree/releases/download/v0.1.0/VietTree-Setup-0.1.0.exe",
+    "sizeBytes":  49074585,
+    "sha256":  "874409e523d34600cd8dbdfa0ba128d4e45f94934622659f027346166cdfd4a0",
     "notes":  [
-                  "Xưng hô: trên Cây gia phả, chọn hai người (Ctrl+bấm) để xem hai người gọi nhau thế nào, cách gọi miền Bắc và miền Nam cạnh nhau, có thể ghi cách gọi riêng của dòng họ.",
-                  "Các gói bản quyền mới: Miễn phí (tối đa 100 người, đủ chức năng trừ xuất sách gia phả Word), Thuê theo năm và Cá nhân vĩnh viễn (không giới hạn người). Mã kích hoạt cấp cho bản 0.1.x không còn dùng được: hãy gửi mã máy để nhận mã mới. Dữ liệu không bị ảnh hưởng.",
-                  "Xuất sách gia phả ra Word theo khuôn 8 phần: lời nói đầu, gia phong, các đời, hồ sơ từng người có ảnh, bảng tra cứu và thống kê các chi.",
-                  "Hồ sơ thành viên thêm: quá trình học tập, quá trình công tác (mỗi giai đoạn có ảnh riêng), thành tích, câu chuyện, tên húy, nơi cư trú, ảnh mộ phần, nguồn xác minh.",
-                  "Form thêm/sửa thành viên chia thẻ rõ ràng, tải nhiều ảnh và tài liệu một lần, ngày tháng có quy đổi âm/dương và can chi.",
-                  "Báo cáo mới \"Cây gia phả dạng bảng\"; xuất cả cây gia phả ra Excel kèm ảnh chân dung.",
-                  "Lịch ngày giỗ thiết kế lại cho dễ nhìn; trang Quan hệ gia đình có danh sách thành viên luôn hiện bên trái.",
-                  "Mẫu cây gia phả: mọi mẫu hiện đủ họ tên; thêm mẫu \"Cổ điển dọc rút gọn\".",
-                  "Sửa lỗi đổi nền sáng/tối làm phần mềm tắt, và menu bị che khi chọn cỡ chữ lớn."
+                  "Bản phát hành đầu tiên của VietTree – phần mềm quản lý gia phả dòng họ, chạy hoàn toàn trên máy, không gửi dữ liệu lên mạng.",
+                  "Quản lý nhiều dòng họ, các chi, thành viên với hồ sơ đầy đủ: ngày sinh, ngày mất (âm/dương lịch, can chi), nhiều ảnh, tài liệu, quá trình học tập và công tác, mộ phần.",
+                  "Cây gia phả với 23 mẫu, trong đó có mẫu mới \"Cây gọn: đời đầu ngang, đời sau dọc\" xem được nhiều đời nhất trên một màn hình; tranh gia phả treo tường và trang Thiết kế tranh.",
+                  "Xưng hô: chọn hai người (Ctrl+bấm) để xem hai người gọi nhau thế nào, cách gọi miền Bắc và miền Nam cạnh nhau.",
+                  "Lịch ngày giỗ âm lịch, sự kiện dòng họ, nhắc sinh nhật và ngày giỗ.",
+                  "Báo cáo và in ấn: nhiều loại báo cáo ra PDF, Excel, CSV; xuất sách gia phả ra Word; nhập và xuất GEDCOM.",
+                  "Sao lưu tự động và thủ công, phục hồi khi cần.",
+                  "Gói Miễn phí tới 100 người, đủ chức năng trừ xuất sách gia phả Word; gói Thuê theo năm và Cá nhân vĩnh viễn không giới hạn người."
               ]
 }
